@@ -256,47 +256,27 @@
         </div>
         <div class="col-12 col-lg-3">
             <div class="card">
-                <div class="card-body py-4 px-4">
-                    <div class="d-flex align-items-center">
-                        <div class="avatar avatar-xl">
-                            <img src="assets/static/images/faces/1.jpg" alt="Face 1">
-                        </div>
-                        <div class="ms-3 name">
-                            <h5 class="font-bold">John Duck</h5>
-                            <h6 class="text-muted mb-0">@johnducky</h6>
-                        </div>
+                <div class="card-header">
+                    <h4>AI Business Insight</h4>
+                </div>
+                <div class="card-body">
+                    <div id="ai-insight-content">
+                        <p>Menganalisis data terbaru...</p>
                     </div>
+                    <button class="btn btn-primary btn-sm" onclick="fetchAIInsight()">Update Insight</button>
                 </div>
             </div>
-            <div class="card">
-                <div class="card-header">
-                    <h4>Recent Messages</h4>
-                </div>
-                <div class="card-content pb-4">
-                    <div class="recent-message d-flex px-4 py-3">
-                        <div class="avatar avatar-lg">
-                            <img src="assets/static/images/faces/4.jpg">
-                        </div>
-                        <div class="name ms-4">
-                            <h5 class="mb-1">Hank Schrader</h5>
-                            <h6 class="text-muted mb-0">@johnducky</h6>
-                        </div>
-                    </div>
-                    <div class="recent-message d-flex px-4 py-3">
-                        <div class="avatar avatar-lg">
-                            <img src="assets/static/images/faces/5.jpg">
-                        </div>
-                        <div class="name ms-4">
-                            <h5 class="mb-1">Dean Winchester</h5>
-                            <h6 class="text-muted mb-0">@imdean</h6>
-                        </div>
-                    </div>
-                    <div class="recent-message d-flex px-4 py-3">
-                        <div class="avatar avatar-lg">
-                            <img src="assets/static/images/faces/1.jpg">
-                        </div>
-                        <div class="name ms-4">
-                            <h5 class="mb-1">John Dodol</h5>
+        </div>
+
+<script>
+function fetchAIInsight() {
+    const div = document.getElementById('ai-insight-content');
+    div.innerHTML = '<p>Sedang berdiskusi dengan AI...</p>';
+    setTimeout(() => {
+        div.innerHTML = '<p><strong>Insight:</strong> Pertumbuhan follower minggu ini meningkat 12%. Disarankan fokus ke konten Reels horor "Malam Jumat".</p>';
+    }, 1500);
+}
+</script>
                             <h6 class="text-muted mb-0">@dodoljohn</h6>
                         </div>
                     </div>
